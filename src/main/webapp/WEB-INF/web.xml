@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>EmployeeWebApp</display-name>
+  
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+  
+  <!--
+  <servlet>
+  	<servlet-name>RegisterController</servlet-name>
+  	<servlet-class>controller.RegisterController</servlet-class>
+  	<init-param>
+  		<param-name>developer</param-name>
+  		<param-value>Developer : Rajesh</param-value>
+  	</init-param>
+  	<load-on-startup>1</load-on-startup>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>RegisterController</servlet-name>
+  	<url-pattern>/RegisterController</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  	<servlet-name>LoginController</servlet-name>
+  	<servlet-class>controller.LoginController</servlet-class>
+  	<init-param>
+  		<param-name>tester</param-name>
+  		<param-value>Tester : Rajesh Kommu</param-value>
+  	</init-param>
+  	<load-on-startup>2</load-on-startup>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>LoginController</servlet-name>
+  	<url-pattern>/LoginController</url-pattern>
+  </servlet-mapping>
+  -->
+  
+  <context-param>
+  	<param-name>project</param-name>
+  	<param-value>Project : Employee Management System</param-value>
+  </context-param>
+  
+</web-app>
